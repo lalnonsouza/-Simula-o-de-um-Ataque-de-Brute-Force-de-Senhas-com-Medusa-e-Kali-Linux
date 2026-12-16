@@ -12,10 +12,6 @@ Este repositório documenta a criação de um laboratório controlado para simul
 - **Rede:** Host-Only (isolada)
 - **Ferramentas:** Nmap, Medusa
 
-## 📂 Estrutura do Repositório
-- `/wordlists`: Listas de usuários e senhas criadas para os testes.
-- `/images`: Capturas de tela comprovando o reconhecimento, execução e validação dos acessos.
-
 ## 🔍 Etapas Realizadas
 
 ### 1. Reconhecimento de Rede
